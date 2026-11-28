@@ -1,0 +1,53 @@
+* { box-sizing: border-box; }
+body { background: #f4f6f8; color: #172334; }
+.shell { max-width: 1100px; margin: 0 auto; padding: 64px 24px; }
+header { margin-bottom: 32px; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); letter-spacing: -.04em; margin: 8px 0; }
+header p, .hint, .results-header p { color: #64748b; }
+.eyebrow { color: #416b87 !important; font-size: .72rem; font-weight: 700; letter-spacing: .13em; margin: 0; }
+.panel, .notice { background: white; border: 1px solid #e0e7ed; border-radius: 12px; padding: 24px; margin-bottom: 20px; box-shadow: 0 4px 20px #17233408; }
+label { display: block; font-size: .9rem; font-weight: 700; margin-bottom: 9px; }
+.form-row { display: flex; gap: 10px; }
+input { flex: 1; min-width: 0; border: 1px solid #bbc9d4; border-radius: 7px; padding: 12px; font: inherit; }
+button { background: #193f58; color: white; border: 0; border-radius: 7px; padding: 12px 18px; font: inherit; font-weight: 600; cursor: pointer; }
+button:hover:not(:disabled) { background: #285b78; }
+button:disabled { opacity: .55; cursor: not-allowed; }
+.secondary { background: #edf3f6; color: #193f58; }
+.secondary:hover:not(:disabled) { background: #dae8ef; }
+.hint { font-size: .85rem; margin: 10px 0 0; }
+.error { color: #a32727; }
+.results-header { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 20px; }
+.results-header h2 { margin: 5px 0; font-size: 1.3rem; overflow-wrap: anywhere; }
+.results-header p { margin: 0; font-size: .85rem; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; text-align: left; font-size: .88rem; }
+th, td { padding: 12px; border-bottom: 1px solid #e6edf1; max-width: 350px; overflow-wrap: anywhere; vertical-align: top; }
+th { color: #526679; background: #f7f9fa; white-space: nowrap; }
+.empty { color: #64748b; padding: 20px 0; }
+@media (max-width: 560px) { .shell { padding: 40px 16px; } .form-row { flex-direction: column; } .results-header { align-items: flex-start; flex-direction: column; } }
+.login-shell { max-width: 500px; }
+.login-input { display: block; width: 100%; margin-bottom: 20px; }
+.account { display: flex; align-items: center; justify-content: flex-end; gap: 12px; color: #64748b; font-size: .85rem; margin-bottom: 24px; }
+.login-header { position: relative; padding-right: 52px; }
+.settings-button { position: absolute; right: 0; top: 0; width: 44px; height: 44px; padding: 0; font-size: 1.5rem; }
+.modal-backdrop { position: fixed; inset: 0; background: #17233499; display: flex; justify-content: center; align-items: center; padding: 20px; z-index: 10; }
+.modal { width: 100%; max-width: 540px; max-height: 90vh; overflow-y: auto; margin: 0; }
+.modal-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.modal-heading h2 { margin: 6px 0; }
+.close-button { font-size: 1.5rem; line-height: 1; padding: 6px 11px; }
+.settings-note { margin: 8px 0 24px; line-height: 1.5; }
+.modal-actions { display: flex; justify-content: flex-end; gap: 10px; }
+.preview-note { margin: 0 0 12px; }
+
+.clear-settings { margin-right: auto; }
+@media (max-width: 560px) { .modal-actions { flex-wrap: wrap; } }
+.setup-notice { margin: 0 0 20px; line-height: 1.5; }
+.settings-needed { color: #a32727; background: #fde8e8; animation: settings-pulse 1.2s ease-in-out infinite; }
+.settings-needed:hover:not(:disabled) { background: #f9d2d2; }
+@keyframes settings-pulse { 50% { color: #fff; background: #b32929; box-shadow: 0 0 0 5px #b3292926; } }
+@media (prefers-reduced-motion: reduce) { .settings-needed { animation: none; } }
+.config-hint { margin: 0 0 10px; }
+.config-textarea { display: block; width: 100%; min-height: 220px; resize: vertical; border: 1px solid #bbc9d4; border-radius: 7px; padding: 12px; margin-bottom: 20px; font: .85rem/1.5 monospace; }
+.rules-help { color: #334155; line-height: 1.5; font-size: .9rem; }
+.rules-help pre { overflow-x: auto; padding: 14px; background: #f7f9fa; border: 1px solid #e0e7ed; border-radius: 7px; color: #172334; }
+.rules-help a { color: #193f58; }
