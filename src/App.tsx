@@ -63,7 +63,7 @@ service cloud.firestore {
     </main>
   );
 };
-const App: React.FC = () => {
+const AppContent: React.FC = () => {
   const [user, setUser] = useState<User | null>(null);
   const [checking, setChecking] = useState(Boolean(auth));
   const [email, setEmail] = useState('');
@@ -156,4 +156,13 @@ const App: React.FC = () => {
     </div>}
   </main>;
 };
+const App: React.FC = () => (
+  <div className="app-layout">
+    <AppContent />
+    <footer className="site-footer">
+      <span>© 2005 · Made by <a href="https://jlcodelabs.com">jlcodelabs.com</a></span>
+      <a href="mailto:jlcodelabs@gmail.com">jlcodelabs@gmail.com</a>
+    </footer>
+  </div>
+);
 export default App;

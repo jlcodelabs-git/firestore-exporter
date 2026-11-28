@@ -1,5 +1,10 @@
 * { box-sizing: border-box; }
 body { background: #f4f6f8; color: #172334; }
+.app-layout { min-height: 100vh; display: flex; flex-direction: column; }
+.app-layout > .shell { width: 100%; flex: 1; }
+.site-footer { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 8px 24px; padding: 22px 24px; border-top: 1px solid #e0e7ed; color: #64748b; font-size: .8rem; text-align: center; }
+.site-footer a { color: #416b87; text-decoration: none; }
+.site-footer a:hover { text-decoration: underline; }
 .shell { max-width: 1100px; margin: 0 auto; padding: 64px 24px; }
 header { margin-bottom: 32px; }
 h1 { font-size: clamp(2rem, 5vw, 3rem); letter-spacing: -.04em; margin: 8px 0; }
